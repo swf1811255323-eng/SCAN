@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-11-20T07:29:46.911Z",
+  "updatedAt": "2026-11-30T11:56:45.508Z",
   "entries": {
     "id:2f818e595441e547": {
       "company": "武汉格蓝若智能技术股份有限公司",
@@ -1890,6 +1890,36 @@
       "tier": "长期备选",
       "firstSeenAt": "2026-11-20T07:29:46.911Z",
       "notifiedAt": "2026-11-20T07:29:46.910Z",
+      "channel": "smtp"
+    },
+    "id:31764d8c193c48b8": {
+      "company": "前程无忧公开职位",
+      "title": "C++开发实习生招聘 | 成都高新区 | 100元/天 | 成都交大光芒科技股份有限公司",
+      "city": "成都",
+      "url": "https://jobs.51job.com/chengdu-gxq/172998606.html",
+      "tier": "长期备选",
+      "firstSeenAt": "2026-11-30T11:56:45.507Z",
+      "notifiedAt": "2026-11-30T11:56:45.507Z",
+      "channel": "smtp"
+    },
+    "url:b8605900cd8aa69f": {
+      "company": "前程无忧公开职位",
+      "title": "C++开发实习生招聘 | 成都高新区 | 100元/天 | 成都交大光芒科技股份有限公司",
+      "city": "成都",
+      "url": "https://jobs.51job.com/chengdu-gxq/172998606.html",
+      "tier": "长期备选",
+      "firstSeenAt": "2026-11-30T11:56:45.507Z",
+      "notifiedAt": "2026-11-30T11:56:45.507Z",
+      "channel": "smtp"
+    },
+    "ct:前程无忧公开职位|c++开发实习生招聘|成都高新区|100元/天|成都交大光芒科技股份有限公司": {
+      "company": "前程无忧公开职位",
+      "title": "C++开发实习生招聘 | 成都高新区 | 100元/天 | 成都交大光芒科技股份有限公司",
+      "city": "成都",
+      "url": "https://jobs.51job.com/chengdu-gxq/172998606.html",
+      "tier": "长期备选",
+      "firstSeenAt": "2026-11-30T11:56:45.507Z",
+      "notifiedAt": "2026-11-30T11:56:45.507Z",
       "channel": "smtp"
     }
   }
