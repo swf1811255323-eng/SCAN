@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-11-30T11:56:45.508Z",
+  "updatedAt": "2026-12-03T10:44:10.331Z",
   "entries": {
     "id:2f818e595441e547": {
       "company": "武汉格蓝若智能技术股份有限公司",
@@ -1920,6 +1920,36 @@
       "tier": "长期备选",
       "firstSeenAt": "2026-11-30T11:56:45.507Z",
       "notifiedAt": "2026-11-30T11:56:45.507Z",
+      "channel": "smtp"
+    },
+    "id:a96ad8a5c3c5dea1": {
+      "company": "北大信研院",
+      "title": "SoC架构实习生",
+      "city": "上海",
+      "url": "https://www.shixiseng.com/intern/inn_i5nyvpu7ht2f",
+      "tier": "长期备选",
+      "firstSeenAt": "2026-12-03T10:44:10.331Z",
+      "notifiedAt": "2026-12-03T10:44:10.331Z",
+      "channel": "smtp"
+    },
+    "url:60bd541f6df6e96c": {
+      "company": "北大信研院",
+      "title": "SoC架构实习生",
+      "city": "上海",
+      "url": "https://www.shixiseng.com/intern/inn_i5nyvpu7ht2f",
+      "tier": "长期备选",
+      "firstSeenAt": "2026-12-03T10:44:10.331Z",
+      "notifiedAt": "2026-12-03T10:44:10.331Z",
+      "channel": "smtp"
+    },
+    "ct:北大信研院|soc架构实习生": {
+      "company": "北大信研院",
+      "title": "SoC架构实习生",
+      "city": "上海",
+      "url": "https://www.shixiseng.com/intern/inn_i5nyvpu7ht2f",
+      "tier": "长期备选",
+      "firstSeenAt": "2026-12-03T10:44:10.331Z",
+      "notifiedAt": "2026-12-03T10:44:10.331Z",
       "channel": "smtp"
     }
   }
