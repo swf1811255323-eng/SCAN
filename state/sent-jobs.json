@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-03T10:44:10.331Z",
+  "updatedAt": "2026-12-06T07:48:40.545Z",
   "entries": {
     "id:2f818e595441e547": {
       "company": "武汉格蓝若智能技术股份有限公司",
@@ -1950,6 +1950,36 @@
       "tier": "长期备选",
       "firstSeenAt": "2026-12-03T10:44:10.331Z",
       "notifiedAt": "2026-12-03T10:44:10.331Z",
+      "channel": "smtp"
+    },
+    "id:885cd7d2a7fe366e": {
+      "company": "前程无忧公开职位",
+      "title": "后端开发实习生招聘 | 上海 | 180元/天 | 交银金融科技有限公司",
+      "city": "上海",
+      "url": "https://jobs.51job.com/shanghai/156750024.html",
+      "tier": "长期备选",
+      "firstSeenAt": "2026-12-06T07:48:40.545Z",
+      "notifiedAt": "2026-12-06T07:48:40.545Z",
+      "channel": "smtp"
+    },
+    "url:3c4491804acd322f": {
+      "company": "前程无忧公开职位",
+      "title": "后端开发实习生招聘 | 上海 | 180元/天 | 交银金融科技有限公司",
+      "city": "上海",
+      "url": "https://jobs.51job.com/shanghai/156750024.html",
+      "tier": "长期备选",
+      "firstSeenAt": "2026-12-06T07:48:40.545Z",
+      "notifiedAt": "2026-12-06T07:48:40.545Z",
+      "channel": "smtp"
+    },
+    "ct:前程无忧公开职位|后端开发实习生招聘|上海|180元/天|交银金融科技有限公司": {
+      "company": "前程无忧公开职位",
+      "title": "后端开发实习生招聘 | 上海 | 180元/天 | 交银金融科技有限公司",
+      "city": "上海",
+      "url": "https://jobs.51job.com/shanghai/156750024.html",
+      "tier": "长期备选",
+      "firstSeenAt": "2026-12-06T07:48:40.545Z",
+      "notifiedAt": "2026-12-06T07:48:40.545Z",
       "channel": "smtp"
     }
   }
