@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-08T08:10:20.338Z",
+  "generatedAt": "2026-12-08T12:23:30.455Z",
   "years": [
     2026,
     2025,
@@ -116,7 +116,7 @@
     },
     "excludedAreaCount": 0,
     "queryCount": 237,
-    "searchResultCount": 2370,
+    "searchResultCount": 1501,
     "seedSourceCount": 16,
     "searchConcurrency": 6,
     "errorCount": 0
