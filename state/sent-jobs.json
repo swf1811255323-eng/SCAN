@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-06T07:48:40.545Z",
+  "updatedAt": "2026-12-10T04:44:59.570Z",
   "entries": {
     "id:2f818e595441e547": {
       "company": "武汉格蓝若智能技术股份有限公司",
@@ -1980,6 +1980,36 @@
       "tier": "长期备选",
       "firstSeenAt": "2026-12-06T07:48:40.545Z",
       "notifiedAt": "2026-12-06T07:48:40.545Z",
+      "channel": "smtp"
+    },
+    "id:9d293e5b0213aa75": {
+      "company": "������������Ƽ�",
+      "title": "�人��Ϊ ��������ʦ��Java/C/C++/Python/�������ԣ�",
+      "city": "�人�������¼�����ҵ������",
+      "url": "https://jobs.51job.com/wuhan-dhxjs/174467351.html",
+      "tier": "长期备选",
+      "firstSeenAt": "2026-12-10T04:44:59.570Z",
+      "notifiedAt": "2026-12-10T04:44:59.570Z",
+      "channel": "smtp"
+    },
+    "url:99d9c2b988e8383b": {
+      "company": "������������Ƽ�",
+      "title": "�人��Ϊ ��������ʦ��Java/C/C++/Python/�������ԣ�",
+      "city": "�人�������¼�����ҵ������",
+      "url": "https://jobs.51job.com/wuhan-dhxjs/174467351.html",
+      "tier": "长期备选",
+      "firstSeenAt": "2026-12-10T04:44:59.570Z",
+      "notifiedAt": "2026-12-10T04:44:59.570Z",
+      "channel": "smtp"
+    },
+    "ct:������������ƽ�|�人��ϊ��������ʦ��java/c/c++/python/�������ԣ�": {
+      "company": "������������Ƽ�",
+      "title": "�人��Ϊ ��������ʦ��Java/C/C++/Python/�������ԣ�",
+      "city": "�人�������¼�����ҵ������",
+      "url": "https://jobs.51job.com/wuhan-dhxjs/174467351.html",
+      "tier": "长期备选",
+      "firstSeenAt": "2026-12-10T04:44:59.570Z",
+      "notifiedAt": "2026-12-10T04:44:59.570Z",
       "channel": "smtp"
     }
   }
