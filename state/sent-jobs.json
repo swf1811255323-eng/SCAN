@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-10T04:44:59.570Z",
+  "updatedAt": "2026-12-15T21:53:58.187Z",
   "entries": {
     "id:2f818e595441e547": {
       "company": "武汉格蓝若智能技术股份有限公司",
@@ -2010,6 +2010,36 @@
       "tier": "长期备选",
       "firstSeenAt": "2026-12-10T04:44:59.570Z",
       "notifiedAt": "2026-12-10T04:44:59.570Z",
+      "channel": "smtp"
+    },
+    "id:18574e49ee1fba2d": {
+      "company": "得物App",
+      "title": "基础安全运营实习生",
+      "city": "上海",
+      "url": "https://www.shixiseng.com/intern/inn_grqjs3pkolga",
+      "tier": "长期备选",
+      "firstSeenAt": "2026-12-15T21:53:58.187Z",
+      "notifiedAt": "2026-12-15T21:53:58.187Z",
+      "channel": "smtp"
+    },
+    "url:145bb9f3421f6e75": {
+      "company": "得物App",
+      "title": "基础安全运营实习生",
+      "city": "上海",
+      "url": "https://www.shixiseng.com/intern/inn_grqjs3pkolga",
+      "tier": "长期备选",
+      "firstSeenAt": "2026-12-15T21:53:58.187Z",
+      "notifiedAt": "2026-12-15T21:53:58.187Z",
+      "channel": "smtp"
+    },
+    "ct:得物app|基础安全运营实习生": {
+      "company": "得物App",
+      "title": "基础安全运营实习生",
+      "city": "上海",
+      "url": "https://www.shixiseng.com/intern/inn_grqjs3pkolga",
+      "tier": "长期备选",
+      "firstSeenAt": "2026-12-15T21:53:58.187Z",
+      "notifiedAt": "2026-12-15T21:53:58.187Z",
       "channel": "smtp"
     }
   }
