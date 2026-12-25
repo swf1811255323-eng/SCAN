@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-15T21:53:58.187Z",
+  "updatedAt": "2026-12-25T16:01:14.889Z",
   "entries": {
     "id:2f818e595441e547": {
       "company": "武汉格蓝若智能技术股份有限公司",
@@ -2040,6 +2040,36 @@
       "tier": "长期备选",
       "firstSeenAt": "2026-12-15T21:53:58.187Z",
       "notifiedAt": "2026-12-15T21:53:58.187Z",
+      "channel": "smtp"
+    },
+    "id:00b84419cd7c7d0f": {
+      "company": "博世中国",
+      "title": "软件架构与集成实习生-XC",
+      "city": "苏州",
+      "url": "https://www.shixiseng.com/intern/inn_r84hwgtxeoz5",
+      "tier": "长期备选",
+      "firstSeenAt": "2026-12-25T16:01:14.889Z",
+      "notifiedAt": "2026-12-25T16:01:14.889Z",
+      "channel": "smtp"
+    },
+    "url:39eca4f384b2f353": {
+      "company": "博世中国",
+      "title": "软件架构与集成实习生-XC",
+      "city": "苏州",
+      "url": "https://www.shixiseng.com/intern/inn_r84hwgtxeoz5",
+      "tier": "长期备选",
+      "firstSeenAt": "2026-12-25T16:01:14.889Z",
+      "notifiedAt": "2026-12-25T16:01:14.889Z",
+      "channel": "smtp"
+    },
+    "ct:博世中国|软件架构与集成实习生-xc": {
+      "company": "博世中国",
+      "title": "软件架构与集成实习生-XC",
+      "city": "苏州",
+      "url": "https://www.shixiseng.com/intern/inn_r84hwgtxeoz5",
+      "tier": "长期备选",
+      "firstSeenAt": "2026-12-25T16:01:14.889Z",
+      "notifiedAt": "2026-12-25T16:01:14.889Z",
       "channel": "smtp"
     }
   }
