@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-25T16:01:14.889Z",
+  "updatedAt": "2026-12-26T08:51:17.562Z",
   "entries": {
     "id:2f818e595441e547": {
       "company": "武汉格蓝若智能技术股份有限公司",
@@ -2070,6 +2070,36 @@
       "tier": "长期备选",
       "firstSeenAt": "2026-12-25T16:01:14.889Z",
       "notifiedAt": "2026-12-25T16:01:14.889Z",
+      "channel": "smtp"
+    },
+    "id:859b353a4f5f678e": {
+      "company": "����¿����ּ���",
+      "title": "C/C++",
+      "city": "�人�������¼�����ҵ������",
+      "url": "https://jobs.51job.com/wuhan-dhxjs/174580562.html",
+      "tier": "长期备选",
+      "firstSeenAt": "2026-12-26T08:51:17.562Z",
+      "notifiedAt": "2026-12-26T08:51:17.562Z",
+      "channel": "smtp"
+    },
+    "url:63f648d6765385a8": {
+      "company": "����¿����ּ���",
+      "title": "C/C++",
+      "city": "�人�������¼�����ҵ������",
+      "url": "https://jobs.51job.com/wuhan-dhxjs/174580562.html",
+      "tier": "长期备选",
+      "firstSeenAt": "2026-12-26T08:51:17.562Z",
+      "notifiedAt": "2026-12-26T08:51:17.562Z",
+      "channel": "smtp"
+    },
+    "ct:����¿����ּ���|c/c++": {
+      "company": "����¿����ּ���",
+      "title": "C/C++",
+      "city": "�人�������¼�����ҵ������",
+      "url": "https://jobs.51job.com/wuhan-dhxjs/174580562.html",
+      "tier": "长期备选",
+      "firstSeenAt": "2026-12-26T08:51:17.562Z",
+      "notifiedAt": "2026-12-26T08:51:17.562Z",
       "channel": "smtp"
     }
   }
